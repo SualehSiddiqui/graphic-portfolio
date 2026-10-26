@@ -195,7 +195,6 @@ export default function ForGamers() {
                                     {category.number}
                                 </div>
 
-
                                 {/* Main */}
 
                                 <div className="gamer-main">
@@ -237,14 +236,6 @@ export default function ForGamers() {
                                     </div>
 
                                 </div>
-
-
-                                {/* Arrow */}
-
-                                <div className="gamer-arrow">
-                                    <ArrowUpRight size={20} />
-                                </div>
-
 
                                 {/* Background number */}
 

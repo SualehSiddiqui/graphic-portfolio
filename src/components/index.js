@@ -8,7 +8,7 @@ import CharacterCardsComponent from "./CharacterCards";
 import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
 import ScrollToTheSection from "./ScrollToTheSection";
-
+import MagneticButton from "./MagneticButton";
 
 export {
     Navbar,
@@ -21,5 +21,6 @@ export {
     Footer,
     ScrollToTop,
     ScrollToTheSection,
+    MagneticButton,
 }
 

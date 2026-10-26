@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 import "./style.css";
 import Navbar from "../Navbar/index.jsx";
+import MagneticButton from "../MagneticButton/index.jsx";
 
 //Images
 import Img1 from "../../assets/Hero/img1.avif";
@@ -84,8 +85,7 @@ const Hero = () => {
             Since 2022, Artistry World has brought countless creative ideas to life through custom digital artwork, delivering detailed, original work for clients and creators around the world.
           </motion.p>
 
-          <motion.a
-            href="#work"
+          {/* <motion.a
             className="explore-btn"
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
@@ -95,7 +95,12 @@ const Hero = () => {
           >
             <span>EXPLORE THE WORK</span>
             <ArrowDown size={17} />
-          </motion.a>
+          </motion.a> */}
+          <MagneticButton href={"#work"}>
+            <span>
+              EXPLORE THE WORK
+            </span>
+          </MagneticButton>
         </div>
 
         {/* 3D KINETIC ART REEL */}

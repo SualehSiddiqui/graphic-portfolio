@@ -206,31 +206,7 @@
   line-height: 1.8;
 }
 
-/* BUTTON */
-.explore-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
 
-  padding: 17px 23px;
-
-  border: 1px solid var(--border);
-  border-radius: 100px;
-
-  color: var(--white);
-  text-decoration: none;
-
-  font-family: "DM Mono", monospace;
-  font-size: 10px;
-  letter-spacing: 1px;
-
-  transition: 0.3s ease;
-}
-
-.explore-btn:hover {
-  background: var(--white);
-  color: #09090b;
-}
 
 /* 3D KINETIC ART STAGE */
 .art-stage {
