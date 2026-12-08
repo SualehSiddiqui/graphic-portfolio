@@ -1,0 +1,126 @@
+.admin-sidebar {
+    width: 300px;
+    min-height: 100vh;
+    background: #183F34;
+    color: #fff;
+    padding: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.admin-logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #fff;
+    font-family: "Manrope", sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -2px;
+    padding: 0 12px;
+}
+
+.admin-logo span {
+    color: #C5A16A;
+    display: inline;
+}
+
+.admin-logo small {
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    color: #B9C9C0;
+    margin-top: 2px;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.12);
+    margin: 32px 0;
+}
+
+.sidebar-label {
+    color: #A8BDB2;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.8px;
+    padding: 0 12px;
+    margin-bottom: 14px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    width: 100%;
+    padding: 13px 14px;
+    border-radius: 9px;
+    color: #C7D4CD;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.sidebar-link:hover {
+    background: rgba(255, 255, 255, 0.07);
+    color: #fff;
+}
+
+.sidebar-link.active {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    box-shadow: inset 3px 0 #C5A16A;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.logout-link:hover {
+    color: #F0B4A9;
+}
+
+@media (max-width: 768px) {
+    .admin-sidebar {
+        width: 220px;
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 18px;
+    }
+
+    .sidebar-divider {
+        margin: 18px 0;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .sidebar-bottom {
+        margin-top: 18px;
+    }
+}

@@ -9,6 +9,9 @@ import Footer from "./Footer";
 import ScrollToTop from "./ScrollToTop";
 import ScrollToTheSection from "./ScrollToTheSection";
 import MagneticButton from "./MagneticButton";
+import AdminLayout from "./AdminLayout"
+import Table from "./Table"
+import Spinner from "./Spinner"
 
 export {
     Navbar,
@@ -22,5 +25,8 @@ export {
     ScrollToTop,
     ScrollToTheSection,
     MagneticButton,
+    AdminLayout,
+    Table,
+    Spinner
 }
 

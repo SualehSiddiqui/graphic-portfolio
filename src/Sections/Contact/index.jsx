@@ -5,7 +5,6 @@ import {
     MessageCircle,
     Sparkles,
 } from "lucide-react";
-import { FaInstagram } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import "./style.css";
 import { Link } from "react-router-dom";
@@ -25,13 +24,13 @@ const socials = [
     //     href: "#",
     //     target: ""
     // },
-    {
-        name: "INSTAGRAM",
-        value: "@artistryworldss",
-        icon: FaInstagram,
-        href: "https://www.instagram.com/artistryworldss",
-        target: "_blank",
-    },
+    // {
+    //     name: "INSTAGRAM",
+    //     value: "@artistryworldss",
+    //     icon: FaInstagram,
+    //     href: "https://www.instagram.com/artistryworldss",
+    //     target: "_blank",
+    // },
     {
         name: "X / TWITTER",
         value: "@artistryworlds",

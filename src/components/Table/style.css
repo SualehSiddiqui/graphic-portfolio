@@ -1,0 +1,311 @@
+/* ==================================
+   TABLE CONTAINER
+================================== */
+
+.custom-table-container {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e8edf1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(29, 65, 82, 0.05);
+}
+
+.custom-table-container .table-responsive {
+    width: 100%;
+    margin: 0;
+}
+
+/* ==================================
+   MAIN TABLE
+================================== */
+
+.custom-table {
+    width: 100%;
+    margin-bottom: 0 !important;
+    border-collapse: separate;
+    border-spacing: 0;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* ==================================
+   TABLE HEADER
+================================== */
+
+.custom-table thead {
+    background: #183F34;
+}
+
+.custom-table .table-head-row {
+    background: #183F34 !important;
+    color: #ffffff !important;
+    height: 55px;
+    padding: 12px 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    border: none !important;
+    vertical-align: middle;
+}
+
+.table-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Sort button */
+
+.table-sort-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 15px;
+    cursor: pointer;
+    padding: 4px;
+    transition: all 0.2s ease;
+}
+
+.table-sort-btn:hover {
+    color: #ffffff;
+    transform: scale(1.15);
+}
+
+/* ==================================
+   TABLE BODY
+================================== */
+
+.custom-table tbody td {
+    padding: 13px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #475569;
+    border-bottom: 1px solid #edf0f3;
+    vertical-align: middle;
+    background: #ffffff;
+}
+
+/* Alternating rows */
+
+.custom-table tbody tr:nth-child(even) td {
+    background: #f8fafc;
+}
+
+/* Hover effect */
+
+.custom-table tbody tr:hover td {
+    background: rgba(29, 65, 82, 0.055);
+    transition: background 0.2s ease;
+}
+
+/* Clickable rows */
+
+.custom-table tbody tr.clickable-row {
+    cursor: pointer;
+}
+
+/* Last row */
+
+.custom-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Keep checkbox centered */
+.custom-table .custom-checkbox {
+    display: block;
+    margin: 0 auto;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    accent-color: #183F34;
+}
+
+/* ==================================
+   EMPTY TABLE
+================================== */
+
+.custom-table .empty-table {
+    padding: 45px 15px;
+    text-align: center;
+    background: #ffffff !important;
+}
+
+.empty-table-content {
+    color: #94a3b8;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+/* ==================================
+   ACTION BUTTONS
+================================== */
+
+.custom-table .btn {
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 5px 12px;
+    transition: all 0.2s ease;
+}
+
+/* ==================================
+   PAGINATION
+================================== */
+
+.table-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 16px 20px;
+    background: #ffffff;
+    border-top: 1px solid #edf0f3;
+}
+
+.table-pagination-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.total-records,
+.records-per-page {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.total-records span,
+.records-per-page span {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.total-records strong {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 30px;
+    height: 27px;
+    padding: 0 8px;
+    background: rgba(29, 65, 82, 0.08);
+    color: #183F34;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.records-per-page .form-select {
+    width: 75px;
+    height: 32px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    color: #183F34;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.records-per-page .form-select:focus {
+    border-color: #183F34;
+    box-shadow: 0 0 0 3px rgba(29, 65, 82, 0.08);
+}
+
+/* ==================================
+   PAGINATION CONTROLS
+================================== */
+
+.pagination-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.pagination-controls .pagination {
+    margin: 0;
+    gap: 4px;
+}
+
+.pagination-controls .page-link {
+    color: #183F34;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px !important;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: none;
+    transition: all 0.2s ease;
+}
+
+.pagination-controls .page-link:hover {
+    background: rgba(29, 65, 82, 0.08);
+    border-color: #183F34;
+    color: #183F34;
+}
+
+.pagination-controls .active .page-link {
+    background: #183F34;
+    border-color: #183F34;
+    color: #ffffff;
+}
+
+/* ==================================
+   RESPONSIVE DESIGN
+================================== */
+
+@media (max-width: 768px) {
+
+    .custom-table-container {
+        border-radius: 9px;
+    }
+
+    .custom-table .table-head-row {
+        height: 48px;
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .custom-table tbody td {
+        padding: 11px 12px;
+        font-size: 12px;
+    }
+
+    .table-pagination {
+        padding: 14px;
+    }
+
+    .table-pagination-info {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .table-pagination {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .table-pagination-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .pagination-controls {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .total-records span,
+    .records-per-page span {
+        font-size: 11px;
+    }
+}

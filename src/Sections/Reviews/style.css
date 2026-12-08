@@ -1,12 +1,12 @@
 /* =========================================
-   REVIEWS
+   REVIEWS SECTION
 ========================================= */
 
 .reviews-section {
     position: relative;
     width: 100%;
     min-height: 100vh;
-    padding: 50px 0 90px;
+    padding: 100px 0 90px;
     background: #000;
     color: #fff;
     overflow: hidden;
@@ -27,11 +27,7 @@
     grid-template-columns: 1fr 0.55fr;
     gap: 80px;
     align-items: end;
-    margin-bottom: 70px;
-}
-
-.reviews-header-left {
-    min-width: 0;
+    margin-bottom: 75px;
 }
 
 .reviews-eyebrow {
@@ -56,18 +52,12 @@
 
 .reviews-header h2 {
     margin: 0;
-
     font-family: "Manrope", sans-serif;
-
     font-size: clamp(48px, 6.2vw, 82px);
-
     font-weight: 600;
-
     line-height: 0.88;
-
     letter-spacing: -0.065em;
-
-    color: #ffffff;
+    color: #fff;
 }
 
 .reviews-header h2 span {
@@ -90,164 +80,146 @@
 
 .reviews-header-right p {
     max-width: 380px;
-
     margin: 0;
 
     font-family: "Manrope", sans-serif;
-
     font-size: 14px;
-
-    line-height: 1.7;
-
+    line-height: 1.8;
     color: #89858e;
 }
 
 
 /* =========================================
-   SLIDER
+   SHOWCASE
 ========================================= */
 
-.reviews-slider {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-}
-
-.reviews-stage {
+.reviews-showcase {
     position: relative;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
 
-    width: 100%;
-    height: 520px;
+    min-height: 510px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 
 /* =========================================
-   MAIN IMAGE
+   LEFT CONTENT
 ========================================= */
 
-.reviews-main {
+.reviews-content {
     position: relative;
-    z-index: 3;
 
     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-width: 0;
+    padding: 35px 55px 30px 0;
+}
+
+.reviews-content-top {
+    display: flex;
     align-items: center;
-    justify-content: center;
-
-    overflow: hidden;
-
-    background: #080808;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-
-    box-shadow:
-        0 30px 80px rgba(0, 0, 0, 0.55),
-        0 0 50px rgba(139, 92, 246, 0.04);
+    justify-content: space-between;
 }
 
-.reviews-main-image {
-    width: 100%;
-    height: 100%;
+.reviews-content-label,
+.reviews-content-number {
+    font-family: "DM Mono", monospace;
+    font-size: 10px;
+    letter-spacing: 0.13em;
 }
 
-.reviews-main img {
+.reviews-content-label {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.reviews-content-number {
+    color: #8b5cf6;
+}
+
+.reviews-content-main {
+    margin: auto 0;
+    padding: 45px 0;
+}
+
+.reviews-quote-mark {
     display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+    margin-bottom: 15px;
+
+    font-family: Georgia, serif;
+    font-size: 85px;
+    line-height: 0.7;
+    color: #8b5cf6;
+    opacity: 0.9;
 }
 
+.reviews-content-main h3 {
+    margin: 0;
 
-/* Dimensions */
-
-.reviews-main.square {
-    width: 430px;
-    height: 430px;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(30px, 3.3vw, 45px);
+    font-weight: 600;
+    line-height: 1.16;
+    letter-spacing: -0.055em;
+    color: #fff;
 }
 
-.reviews-main.portrait {
-    width: 340px;
-    height: 470px;
+.reviews-content-main h3 span {
+    color: #8b5cf6;
 }
 
-.reviews-main.landscape {
-    width: 570px;
-    height: 350px;
+.reviews-content-main p {
+    max-width: 340px;
+    margin: 25px 0 0;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #89858e;
 }
 
-
-/* =========================================
-   SIDE PREVIEWS
-========================================= */
-
-.reviews-preview {
-    position: absolute;
-    z-index: 1;
-
-    overflow: hidden;
-
-    opacity: 0.22;
-    filter: grayscale(0.15);
-
-    border: 1px solid rgba(255, 255, 255, 0.08);
-
-    transition:
-        opacity 0.35s ease,
-        transform 0.35s ease;
+.reviews-content-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
 }
 
-.reviews-preview img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.reviews-preview-left {
-    left: 3%;
-    transform: translateX(-10%);
-}
-
-.reviews-preview-right {
-    right: 3%;
-    transform: translateX(10%);
-}
-
-.reviews-preview-left,
-.reviews-preview-right {
-    width: 240px;
-    height: 300px;
-}
-
-.reviews-preview-left img,
-.reviews-preview-right img {
-    object-fit: cover;
+.reviews-content-bottom>span {
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 0.13em;
+    color: rgba(255, 255, 255, 0.4);
 }
 
 
 /* =========================================
-   ARROWS
+   NAVIGATION ARROWS
 ========================================= */
 
-.reviews-side-button {
-    position: absolute;
-    z-index: 5;
+.reviews-arrows {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
 
+.reviews-arrow {
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 44px;
-    height: 44px;
+    width: 43px;
+    height: 43px;
 
     padding: 0;
 
     border: 1px solid rgba(255, 255, 255, 0.16);
-    background: rgba(0, 0, 0, 0.7);
+    background: transparent;
     color: #fff;
 
     cursor: pointer;
@@ -255,36 +227,126 @@
     transition:
         background 0.25s ease,
         border-color 0.25s ease,
-        color 0.25s ease,
         transform 0.25s ease;
 }
 
-.reviews-side-button:hover {
+.reviews-arrow:hover {
     background: #8b5cf6;
     border-color: #8b5cf6;
-    color: #fff;
-}
-
-.reviews-prev {
-    left: 0;
-}
-
-.reviews-next {
-    right: 0;
+    transform: translateY(-3px);
 }
 
 
 /* =========================================
-   CONTROLS
+   RIGHT IMAGE AREA
+========================================= */
+
+.reviews-image-area {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    padding: 35px 0 35px 30px;
+
+    border-left: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.reviews-image-frame {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 440px;
+
+    overflow: hidden;
+
+    background: #080808;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    box-shadow:
+        0 30px 80px rgba(0, 0, 0, 0.5),
+        0 0 50px rgba(139, 92, 246, 0.04);
+}
+
+.reviews-image-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+}
+
+.reviews-image-inner img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.reviews-image-overlay {
+    position: absolute;
+    z-index: 3;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 17px 20px;
+
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.85),
+            transparent);
+
+    font-family: "DM Mono", monospace;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    color: rgba(255, 255, 255, 0.65);
+    pointer-events: none;
+}
+
+.reviews-image-overlay span:last-child {
+    color: #8b5cf6;
+}
+
+.reviews-image-decoration {
+    position: absolute;
+    z-index: 1;
+
+    width: 180px;
+    height: 180px;
+
+    right: -25px;
+    top: -25px;
+
+    border-top: 1px solid rgba(139, 92, 246, 0.4);
+    border-right: 1px solid rgba(139, 92, 246, 0.4);
+}
+
+
+/* =========================================
+   BOTTOM CONTROLS
 ========================================= */
 
 .reviews-controls {
     display: grid;
-    grid-template-columns: 100px minmax(0, 1fr) 120px;
+    grid-template-columns: 100px minmax(0, 1fr) 150px;
     align-items: center;
     gap: 30px;
 
-    margin-top: 35px;
+    margin-top: 30px;
 }
 
 .reviews-counter {
@@ -326,7 +388,7 @@
     background: #8b5cf6;
 }
 
-.reviews-platform {
+.reviews-navigation-label {
     text-align: right;
 
     font-family: "DM Mono", monospace;
@@ -343,67 +405,47 @@
 @media (max-width: 900px) {
 
     .reviews-section {
-        padding: 100px 0 75px;
+        padding: 85px 0 75px;
     }
 
     .reviews-header {
         grid-template-columns: 1fr;
         gap: 30px;
-        margin-bottom: 50px;
+        margin-bottom: 55px;
     }
 
-    .reviews-header-right {
-        padding-bottom: 0;
+    .reviews-showcase {
+        grid-template-columns: 0.85fr 1.15fr;
+        min-height: 430px;
     }
 
-    .reviews-header-right p {
-        max-width: 500px;
+    .reviews-content {
+        padding: 28px 25px 25px 0;
     }
 
-    .reviews-stage {
-        height: 470px;
+    .reviews-content-main h3 {
+        font-size: 34px;
     }
 
-    .reviews-main.square {
-        width: 380px;
-        height: 380px;
+    .reviews-content-main p {
+        font-size: 12px;
     }
 
-    .reviews-main.portrait {
-        width: 300px;
-        height: 420px;
+    .reviews-image-area {
+        padding: 25px 0 25px 22px;
     }
 
-    .reviews-main.landscape {
-        width: 500px;
-        height: 310px;
+    .reviews-image-frame {
+        height: 370px;
     }
 
-    .reviews-preview-left,
-    .reviews-preview-right {
-        width: 180px;
-        height: 240px;
+    .reviews-content-bottom {
+        align-items: flex-end;
     }
 
-    .reviews-preview-left {
-        left: 0;
-    }
-
-    .reviews-preview-right {
-        right: 0;
-    }
-
-    .reviews-side-button {
-        width: 40px;
-        height: 40px;
-    }
-
-    .reviews-prev {
-        left: 5px;
-    }
-
-    .reviews-next {
-        right: 5px;
+    .reviews-arrow {
+        width: 38px;
+        height: 38px;
     }
 }
 
@@ -416,7 +458,7 @@
 
     .reviews-section {
         min-height: auto;
-        padding: 90px 0 65px;
+        padding: 85px 0 65px;
     }
 
     .reviews-container {
@@ -424,7 +466,8 @@
     }
 
     .reviews-header {
-        margin-bottom: 35px;
+        gap: 25px;
+        margin-bottom: 40px;
     }
 
     .reviews-eyebrow {
@@ -433,68 +476,84 @@
     }
 
     .reviews-header h2 {
-        font-size: clamp(46px, 15vw, 68px);
+        font-size: clamp(46px, 14vw, 68px);
     }
 
     .reviews-header-right p {
         font-size: 13px;
-        line-height: 1.65;
+        line-height: 1.7;
     }
 
-    .reviews-stage {
-        height: 390px;
+    .reviews-showcase {
+        grid-template-columns: 1fr;
+        border-bottom: 0;
     }
 
-    .reviews-main.square {
-        width: min(300px, 76vw);
-        height: min(300px, 76vw);
+    .reviews-content {
+        order: 2;
+        padding: 25px 0 20px;
     }
 
-    .reviews-main.portrait {
-        width: min(245px, 65vw);
-        height: min(340px, 90vw);
+    .reviews-content-top {
+        margin-bottom: 15px;
     }
 
-    .reviews-main.landscape {
-        width: min(330px, 82vw);
-        height: min(205px, 51vw);
+    .reviews-content-main {
+        padding: 25px 0 35px;
     }
 
-    .reviews-preview {
-        opacity: 0.1;
+    .reviews-quote-mark {
+        font-size: 65px;
+        margin-bottom: 10px;
     }
 
-    .reviews-preview-left,
-    .reviews-preview-right {
-        width: 110px;
-        height: 150px;
+    .reviews-content-main h3 {
+        font-size: clamp(32px, 9vw, 42px);
     }
 
-    .reviews-preview-left {
-        left: -35px;
+    .reviews-content-main p {
+        max-width: 100%;
+        margin-top: 18px;
+        font-size: 13px;
     }
 
-    .reviews-preview-right {
-        right: -35px;
+    .reviews-content-bottom {
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
     }
 
-    .reviews-side-button {
-        width: 36px;
-        height: 36px;
+    .reviews-image-area {
+        order: 1;
+
+        padding: 0;
+        border-left: 0;
     }
 
-    .reviews-side-button svg {
-        width: 16px;
-        height: 16px;
+    .reviews-image-frame {
+        height: auto;
+        min-height: 280px;
+        max-height: 420px;
+        aspect-ratio: 1 / 1;
+    }
+
+    .reviews-image-inner img {
+        object-fit: contain;
+    }
+
+    .reviews-image-decoration {
+        width: 80px;
+        height: 80px;
+        right: -10px;
+        top: -10px;
     }
 
     .reviews-controls {
         grid-template-columns: 65px minmax(0, 1fr) 85px;
         gap: 15px;
-        margin-top: 25px;
+        margin-top: 15px;
     }
 
-    .reviews-platform {
-        font-size: 8px;
+    .reviews-navigation-label {
+        font-size: 7px;
     }
 }

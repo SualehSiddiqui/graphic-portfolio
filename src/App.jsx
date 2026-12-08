@@ -1,10 +1,56 @@
 import { Outlet } from "react-router-dom";
-import { ScrollToTop } from "./components";
+import { ScrollToTop, Spinner } from "./components";
+import authService from "./Services/auth";
+import Cookie from "js-cookie";
+import { useEffect } from "react";
+import { login, logout, startChecking } from "./Store/authSlice.js";
+import { useDispatch, useSelector } from "react-redux";
 
 function App() {
+  const dispatch = useDispatch();
+
+  const checkUser = async () => {
+    dispatch(startChecking());
+
+    const user = await authService.getCurrentUser();
+    if (user) {
+      dispatch(login(user));
+    } else {
+      dispatch(logout());
+    }
+  };
+
+  useEffect(() => {
+    checkUser();
+  }, []);
+
+  const checkLoginStatus = () => {
+    const loginTimestamp = Cookie.get('loginTimestamp');
+
+    if (loginTimestamp) {
+      const currentTime = Date.now();
+      const timeElapsed = currentTime - loginTimestamp;
+      const twentyFourHoursInMs = 24 * 60 * 60 * 1000; // 24 hours in milliseconds
+
+      if (timeElapsed > twentyFourHoursInMs) {
+        // If more than 24 hours have passed, log out the user
+        dispatch(logout);
+        Cookies.removeItem('user');
+        Cookies.removeItem('token');
+        Cookies.removeItem('timestamp');
+      }
+    };
+  };
+
+  useEffect(() => {
+    checkLoginStatus()
+  }, []);
+
+  const spinnerStatus = useSelector(state => state.spinner.status)
 
   return (
     <>
+      {spinnerStatus && <Spinner />}
       <ScrollToTop />
       <Outlet />
     </>

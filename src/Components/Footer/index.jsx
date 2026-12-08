@@ -4,18 +4,12 @@ import {
     ArrowUpRight,
     ArrowUp,
 } from "lucide-react";
-import { FaInstagram } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { Link } from "react-router-dom";
 
 export default function Footer() {
 
     const socialLinks = [
-        {
-            name: "Instagram",
-            icon: <FaInstagram size={16} />,
-            url: "https://www.instagram.com/artistryworldss",
-        },
         {
             name: "Twitter",
             icon: <FaXTwitter size={16} />,
